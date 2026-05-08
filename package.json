@@ -1,0 +1,27 @@
+{
+  "name": "skill-orchestrator",
+  "version": "1.0.0",
+  "description": "A platform-agnostic skill orchestrator that chains skills together as an interactive workflow",
+  "type": "module",
+  "bin": {
+    "skill-orchestrator": "./bin/install.mjs"
+  },
+  "scripts": {
+    "install-skill": "node bin/install.mjs",
+    "test": "python -m pytest tests/ -q"
+  },
+  "keywords": [
+    "skill-orchestrator",
+    "hermes",
+    "cursor",
+    "github-copilot",
+    "workflow",
+    "skills",
+    "ai-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
